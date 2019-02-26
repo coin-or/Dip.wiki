@@ -31,24 +31,24 @@ _Note that the DIP project was formerly known as *DECOMP*._
 Travis-CI (OS X and Linux) 
 
 
-![](https://travis-ci.org/coin-or/Dip.svg?branch=master, link=https://travis-ci.org/coin-or/Dip) 
+![https://travis-ci.org/coin-or/Dip](https://travis-ci.org/coin-or/Dip.svg?branch=master) 
 
 Appveyor (Windows) 
 
 
-![](https://ci.appveyor.com/api/projects/status/omb0lhiutlh6qnco/branch/master?svg=true, link=https://ci.appveyor.com/project/tkralphs/dip) 
+![https://ci.appveyor.com/project/tkralphs/dip](https://ci.appveyor.com/api/projects/status/omb0lhiutlh6qnco/branch/master?svg=true) 
 
 
 
 ## Download
 
-![](https://api.bintray.com/packages/coin-or/download/Dip/images/download.svg?version=0.92, link=https://bintray.com/coin-or/download/Dip/0.92/link) 
+![https://bintray.com/coin-or/download/Dip/0.92/link](https://api.bintray.com/packages/coin-or/download/Dip/images/download.svg?version=0.92) 
 
 
 
 ## Cite
 
-![](https://zenodo.org/badge/23778922.svg, link=https://zenodo.org/badge/latestdoi/23778922)
+![https://zenodo.org/badge/latestdoi/23778922](https://zenodo.org/badge/23778922.svg)
 
 
 ## Supported Platforms
