@@ -132,40 +132,40 @@ January 15, 2017
     * Minor bug fix
     * Add support for Appveyor and Travis
     * Install examples with DipPy
-    * Click [https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.92.2&new_path=%2Freleases%2F0.92.2 here] to view change set for this release.
+    * Click [here](https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.92.2&new_path=%2Freleases%2F0.92.2) to view change set for this release.
 
 November 12, 2015
 
  * DIP [0.92.2](https://projects.coin-or.org/Dip/browser/releases/0.92.2) released.
-    * Got rid of pesky global variable !DecompInf, fixing problem with static builds. 
+    * Got rid of pesky global variable DecompInf, fixing problem with static builds. 
     * Fix bugs in wedding planner example
-    * Fix bugs in !DipPy to allow returning no solutions, even when an exact subproblem solver is used and to allow no branching candidates when branching. 
-    * Click [https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.92.1&new_path=%2Freleases%2F0.92.2 here] to view change set for this release.
+    * Fix bugs in DipPy to allow returning no solutions, even when an exact subproblem solver is used and to allow no branching candidates when branching. 
+    * Click [here](https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.92.1&new_path=%2Freleases%2F0.92.2) to view change set for this release.
 
 November 12, 2015
 
  * DIP [0.91.6](https://projects.coin-or.org/Dip/browser/releases/0.91.6) released.
     * Fix bugs in wedding planner example
-    * Fix bugs in !DipPy to allow no branching candidates when branching. 
-    * Click [https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.92.2&new_path=%2Freleases%2F0.92.2 here] to view change set for this release.
+    * Fix bugs in DipPy to allow no branching candidates when branching. 
+    * Click [here](https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.92.2&new_path=%2Freleases%2F0.92.2) to view change set for this release.
 
 October 8, 2015
 
  * DIP [0.92.1](https://projects.coin-or.org/Dip/browser/releases/0.92.1) released.
     * Fixed problem with dependency linking
-    * Click [https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.92.1&new_path=%2Freleases%2F0.92.0 here] to view change set for this release.
+    * Click [here](https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.92.1&new_path=%2Freleases%2F0.92.0) to view change set for this release.
 
 October 1, 2015
 
  * DIP [0.92.0](https://projects.coin-or.org/Dip/browser/releases/0.92.0) released.
     * First release in stable series (see new features below).
-    * Click [https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.92.0&new_path=%2Freleases%2F0.91.5 here] to view change set for this release.
+    * Click [here](https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.92.0&new_path=%2Freleases%2F0.91.5) to view change set for this release.
 
 September 26, 2015
 
  * DIP [0.91.5](https://projects.coin-or.org/Dip/browser/releases/0.91.5) released.
     * Small bug fix when SYMPHONY is used and multiple columns are generated in each iteration.
-    * Click [https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.91.5&new_path=%2Freleases%2F0.91.4 here] to view change set for this release.
+    * Click [here](https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.91.5&new_path=%2Freleases%2F0.91.4) to view change set for this release.
 
 September 22, 2015
 
@@ -177,7 +177,7 @@ September 22, 2015
     * Added interface to Gurobi.
     * Added ability to select solver at run time rather than compile time.
     * In DipPy, the user can now return a status in the subproblem solve to indicate whether the subproblem was solved exactly. Previously, DipPy solved the subproblem to optimality internally whenever no solution was returned, which is unnecessary if the user's subproblem solver is exact. It also means that the user was previously required to provide a full description of the subproblem.
-    * Click [https://projects.coin-or.org/Dip/changeset?old_path=%2Fstable%2F0.91&new_path=%2Fstable%2F0.92 here] to view change set for 0.92.
+    * Click [here](https://projects.coin-or.org/Dip/changeset?old_path=%2Fstable%2F0.91&new_path=%2Fstable%2F0.92) to view change set for 0.92.
 
 June 2, 2015
 
@@ -185,25 +185,25 @@ June 2, 2015
     * Fixed bugs in examples
     * Updates to dependencies
     * Small bug fixes
-    * Click [https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.91.3&new_path=%2Freleases%2F0.91.4 here] to view change set for this release.
+    * Click [here](https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.91.3&new_path=%2Freleases%2F0.91.4) to view change set for this release.
 
 April 4, 2015
  * DIP [0.91.3](https://projects.coin-or.org/Dip/browser/releases/0.91.3) released.
     * Incorporating fixes for Doxygen documentation
-    * Click [https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.91.2&new_path=%2Freleases%2F0.91.3 here] to view change set for this release.
+    * Click [here](https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.91.2&new_path=%2Freleases%2F0.91.3) to view change set for this release.
 
 March 11, 2015
  * DIP [0.91.2](https://projects.coin-or.org/Dip/browser/releases/0.91.2) released.
     * Fixed issue with master only variable when solving master as an integer program.
     * Added ability to generate multiple columns per iteration with SYMPHONY and Cbc.
-    * Click [https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.91.1&new_path=%2Freleases%2F0.91.2 here] to view change set for this release.
+    * Click [here](https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.91.1&new_path=%2Freleases%2F0.91.2) to view change set for this release.
 
 February 11, 2015
  * DIP [0.91.1](https://projects.coin-or.org/Dip/browser/releases/0.91.1) released.
     * Updating dependencies.
     * Fix for dependency linking
     * Fix to installation with `DESTDIR`
-    * Click [https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.91.0&new_path=%2Freleases%2F0.91.1 here] to view change set for this release.
+    * Click [here](https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.91.0&new_path=%2Freleases%2F0.91.1) to view change set for this release.
 
 January 20, 2015
  * DIP [0.91.0](https://projects.coin-or.org/Dip/browser/releases/0.91.0) released.
@@ -211,28 +211,28 @@ January 20, 2015
       * Solution of individual subproblems can be parallelized
       * Multiple subproblems can be solved simultaneously
       * Multiple algorithms can be executed in parallel (branch and cut plus one or more decomposition-based algorithms)
-    * Warm starting for solutions of subproblems is supported when using [https://projects.coin-or.org/svn/SYMPHONY SYMPHONY] as the subproblem solver.
+    * Warm starting for solutions of subproblems is supported when using [SYMPHONY](https://projects.coin-or.org/svn/SYMPHONY) as the subproblem solver.
     * Unbounded feasible regions now supported.
     * Explicit treatment of master-only variables.
-    * Click [https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.9.12&old=1236&new_path=%2Freleases%2F0.91.0 here] to view change set for this release.
+    * Click [here](https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.9.12&old=1236&new_path=%2Freleases%2F0.91.0) to view change set for this release.
 
 January 4, 2015
  * DIP [0.9.12](https://projects.coin-or.org/Dip/browser/releases/0.9.12) released.
     * Fixed long-standing issues with stand-alone apps
     * Small some bug fixes
-    * Click [https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.9.11&old=1207&new_path=%2Freleases%2F0.9.12 here] to view change set for this release.
+    * Click [here](https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.9.11&old=1207&new_path=%2Freleases%2F0.9.12) to view change set for this release.
 
 July 10, 2014
  * DIP [0.9.11](https://projects.coin-or.org/Dip/browser/releases/0.9.11) released.
     * Added some new DipPy examples
     * Small bug fixes
-    * Click [https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.9.10&old=1163&new_path=%2Freleases%2F0.9.11 here] to view change set for this release.
+    * Click [here](https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.9.10&old=1163&new_path=%2Freleases%2F0.9.11) to view change set for this release.
 
 June 25, 2014
  * DIP [0.9.10](https://projects.coin-or.org/Dip/browser/releases/0.9.10) released.
     * Fixes to stand-alone app examples
     * Fixes to Visual studio files for examples to support property pages
-    * Click [https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.9.9&old=1163&new_path=%2Freleases%2F0.9.10 here] to view change set for this release.
+    * Click [here](https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.9.9&old=1163&new_path=%2Freleases%2F0.9.10) to view change set for this release.
 
 March 7, 2014
   * New stable version [0.91](https://projects.coin-or.org/Dip/browser/stable/0.91)
@@ -244,55 +244,55 @@ December 17, 2013
  * DIP [0.9.9](https://projects.coin-or.org/Dip/browser/releases/0.9.9) released.
     * Fixes to DipPy build and examples
     * Fixes to allow CGL cuts to be generated from within DipPy branch and price.
-    * Click [https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.9.8&new_path=%2Freleases%2F0.9.9 here] to view change set for this release.
+    * Click [here](https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.9.8&new_path=%2Freleases%2F0.9.9) to view change set for this release.
 
 November 24, 2013
  * DIP [0.9.8](https://projects.coin-or.org/Dip/browser/releases/0.9.8) released.
     * Fixes to DipPy examples
     * Support for dependency linking
-    * Click [https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.9.7&new_path=%2Freleases%2F0.9.8 here] to view change set for this release.
+    * Click [here](https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.9.7&new_path=%2Freleases%2F0.9.8) to view change set for this release.
 
 November 24, 2013
  * DIP [0.9.7](https://projects.coin-or.org/Dip/browser/releases/0.9.7) released.
     * Fixes to DipPy examples
     * Support for dependency linking
-    * Click [https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.9.6&new_path=%2Freleases%2F0.9.7 here] to view change set for this release.
+    * Click [here](https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.9.6&new_path=%2Freleases%2F0.9.7) to view change set for this release.
 
 November 3, 2013
  * DIP [0.9.6](https://projects.coin-or.org/Dip/browser/releases/0.9.6) released.
     * Fixes to allow proper installation of DipPy on Mac OS X
-    * Click [https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.9.5&new_path=%2Freleases%2F0.9.6 here] to view change set for this release.
+    * Click [here](https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.9.5&new_path=%2Freleases%2F0.9.6) to view change set for this release.
 
 November 2, 2013
  * DIP [0.9.5](https://projects.coin-or.org/Dip/browser/releases/0.9.5) released.
     * Small fixes to DipPy
-    * Click [https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.9.4&new_path=%2Freleases%2F0.9.5 here] to view change set for this release.
+    * Click [here](https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.9.4&new_path=%2Freleases%2F0.9.5) to view change set for this release.
 
 October 21, 2013
  * DIP [0.9.4](https://projects.coin-or.org/Dip/browser/releases/0.9.4) released.
     * Fixes to parallel subproblem solution mode with OpenMP
-    * Click [https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.9.3&new_path=%2Freleases%2F0.9.4 here] to view change set for this release.
+    * Click [here](https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.9.3&new_path=%2Freleases%2F0.9.4) to view change set for this release.
 
 October 18, 2013
  * DIP [0.9.3](https://projects.coin-or.org/Dip/browser/releases/0.9.3) released.
    * More updates to build system
-    * Click [https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.9.2&new_path=%2Freleases%2F0.9.3 here] to view change set for this release.
+    * Click [here](https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.9.2&new_path=%2Freleases%2F0.9.3) to view change set for this release.
 
 October 16, 2013
  * DIP [0.9.2](https://projects.coin-or.org/Dip/browser/releases/0.9.2) released.
    * Updates to build system
-    * Click [https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.9.1&new_path=%2Freleases%2F0.9.2 here] to view change set for this release.
+    * Click [here](https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.9.1&new_path=%2Freleases%2F0.9.2) to view change set for this release.
 
 October 3, 2013
  * DIP [0.9.1](https://projects.coin-or.org/Dip/browser/releases/0.9.1) released.
    * Fixes to Python installation
    * Fix to DipPy
-    * Click [https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.9.0&new_path=%2Freleases%2F0.9.1 here] to view change set for this release.
+    * Click [here](https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.9.0&new_path=%2Freleases%2F0.9.1) to view change set for this release.
 
 September 18, 2013
  * DIP [0.9.0](https://projects.coin-or.org/Dip/browser/releases/0.9.0) released.
    * First release from stable [0.9](https://projects.coin-or.org/Dip/browser/stable/0.9).
-    * Click [https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.8.2&new_path=%2Freleases%2F0.9.0 here] to view change set for this release.
+    * Click [here](https://projects.coin-or.org/Dip/changeset?old_path=%2Freleases%2F0.8.2&new_path=%2Freleases%2F0.9.0) to view change set for this release.
 
 January 23, 2013
  * New stable version [0.9](https://projects.coin-or.org/Dip/browser/stable/0.9).

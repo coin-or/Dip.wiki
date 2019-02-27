@@ -27,7 +27,7 @@ On Python 2.7, to obtain/install binaries:
    * Download [https://projects.coin-or.org/Dip/attachment/wiki/DipPy/install-folder-small.zip] and extract it to your installation folder.
    * After downloading and extracting files the contents of your installation folder should be as follows:
 
-     [[Image(install-folder-contents.png, 250px)]]
+     ![](install-folder-contents.png, 250px)
    * Follow the instructions in README.txt.
      * You can use other versions of Python 2.7, but you will need to edit install.cmd (from install-folder-small.zip) accordingly. Also, Gimpy only works with 32-bit Python 2.7.
    
