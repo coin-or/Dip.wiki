@@ -67,12 +67,12 @@ Appveyor (Windows)
 
 ## Screen Shots
 
-| ![](SolverStudioPic1.PNG, 500px) | ![](SolverStudioPic3.png, 500px) |
+| ![](Home/SolverStudioPic1.PNG) | ![](Home/SolverStudioPic3.png) |
 |----------------------------------|----------------------------------|
 | | |
 |=  *Solver Studio screen shot*  =|=  *Choosing algorithm in Solver Studio*  =|
 | | |
-| ![](GrUMPyPic.PNG, 500px) | ![](DipPyPic2.PNG, 500px) |
+| ![](Home/GrUMPyPic.PNG) | ![](Home/DipPyPic2.PNG) |
 | | |
 |=  *Displaying search tree using GrUMPy*  =|=  *Editing DipPy Model with Eclipse and PyDev*  =|
 | | |
